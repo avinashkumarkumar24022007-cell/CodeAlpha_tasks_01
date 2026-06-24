@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header id="home">
+        <h1 class="logo">
+            📸 Image<span>Gallery</span>
+        </h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!-- -- Hero section -- -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to image Gallery</h2>
+            <p>View amazing photographs and special moments all in one place</p>
+            <a href="#gallery" class="scroll-btn">
+                Explore Gallery ↓
+            </a>
+        </div>
+    </section>
+    <!-- --Image Gallery Section-- -->
+    <section class="gallery-section">
+        <div class="gallery-header">
+            <h3>Image Gallery</h3>
+            <p>Explore our collection of beautiful images.</p>
+        </div>
+
+        <!--Filter Button-->
+        <div class="filter-buttons">
+            <button class="active" data-filter="All">All</button>
+            <button data-filter="nature">Nature</button>
+            <button data-filter="animals">Animals</button>
+            <button data-filter="technology">Technology</button>
+            <button data-filter="cars">Cars</button>
+            <button data-filter="travel">Travel</button>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="🔍 Search images by title or category...">
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="gallery">
+
+            <!-- Card 1 -->
+            <div class="gallery-card nature">
+                <img src="https://1.bp.blogspot.com/--8bwX3PZJDY/UJtMEeIabUI/AAAAAAAABn8/WTQhlANKLYQ/s1600/rain+storm+clearing2,+rainforest+tower,+Sacha+Lodge,+Ecuador+2011.JPG"
+                    alt="Nature">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4>Brazilian Amazon Rainforest</h4>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="gallery-card animals">
+                <img src="https://img.freepik.com/premium-photo/wildlife-harmony-capturing-animals-their-natural-habitat_1021867-20694.jpg"
+                    alt="Animal">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4> Leopard </h4>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="gallery-card technology">
+                <img src="https://static.vecteezy.com/system/resources/previews/024/308/251/large_2x/digital-technology-background-illustration-ai-generative-free-photo.jpg"
+                    alt="Technology">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4> Mondern Tech</h4>
+                    <p>Technology</p>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="gallery-card cars">
+                <img src="https://wallpapercave.com/wp/wp7313005.jpg" alt="Car">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4>Sports Car</h4>
+                    <p>Cars</p>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="gallery-card travel">
+                <img src="https://wallpapercave.com/wp/wp11651797.jpg" alt="Travel">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4>Mountain</h4>
+                    <p>Travel</p>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="gallery-card nature">
+                <img src="https://img.freepik.com/premium-photo/aerial-view-sunset-sky-aerial-dramatic-gold-sunset-sky-with-evening-sky-clouds-sea_137240-10.jpg"
+                    alt="Nature">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4>Ocean View</h4>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <!-- Card 7 -->
+            <div class="gallery-card animals">
+                <img src="https://images6.alphacoders.com/650/thumb-1920-650147.jpg" alt="Animal">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4>Cute Panda</h4>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <!-- Card 8 -->
+            <div class="gallery-card technology">
+                <img src="https://img.freepik.com/premium-photo/ai-face-concept-background_935074-9839.jpg"
+                    alt="Technology">
+                <div class="overlay">
+                    <span>🔍 View Image</span>
+                </div>
+                <div class="card-content">
+                    <h4>Smart AI</h4>
+                    <p>Technology</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--About Us-->
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2>About Us</h2>
+
+            <p>
+                Welcome to Image Gallery, a platform designed to showcase
+                beautiful and inspiring images from various categories such as
+                Nature, Animals, Technology, Cars, and Travel.
+            </p>
+
+            <p>
+                Our goal is to provide users with an engaging visual experience
+                through a responsive gallery, category filters, search features,
+                and full-screen image viewing.
+            </p>
+        </div>
+    </section>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn">&times;</span>
+        <span class="prev-btn">&#10094;</span>
+
+        <img id="lightbox-img" src="" alt="">
+
+        <span class="next-btn">&#10095;</span>
+    </div>
+
+    <footer>
+        <div class="contact-info" id="contact">
+            <h3>Contact Us</h3>
+            <p>📧 Email: avinashvictus202025@gmail.com</p>
+            <p>📞 Phone: +91 62013 18879</p>
+            <p>📍 Address: Punjab, India</p>
+        </div>
+
+        <p class="copyright">
+            © 2026 Image Gallery. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
